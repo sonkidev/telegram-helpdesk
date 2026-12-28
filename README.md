@@ -1,6 +1,6 @@
 # Telegram Helpdesk
 
-A small transactional support desk with durable tickets, a shared queue and an audit log. Built as an AI-assisted portfolio project for human code review.
+A small transactional support desk with durable tickets, a shared queue and an audit log. A portfolio prototype with an offline demo and automated tests.
 
 ## Domain model
 
